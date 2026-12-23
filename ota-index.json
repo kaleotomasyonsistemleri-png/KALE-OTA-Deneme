@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "releases": [
+    {
+      "version": "60.3.50",
+      "buildId": "kale-60350-20261223202005",
+      "tag": "v60.3.50",
+      "releaseId": "a16d6ffc1d7569d1a9927118ca9ee634ddaecf0414ebc1683be6d89412ec21a5",
+      "manifestUrl": "https://github.com/kaleotomasyonsistemleri-png/KALE-OTA-Deneme/releases/download/v60.3.50/manifest.json",
+      "target": {
+        "mode": "devices",
+        "tokens": [
+          "148015a4f09d00252a667ad5148a71532814acc247b095fbbca984156ea74f03"
+        ],
+        "scope": {
+          "companies": [
+            "ef85ec3358c7c9ec28df62a2e8e7d9d84b0a64dff02f5a7fa091160cd52cce41"
+          ],
+          "sites": [
+            "280a119116239957c732f11450c54d8f3ec8f7888bc942f7e3fc3a63b198e834"
+          ],
+          "devices": [
+            "41d6ca2b813ecb3d0e6216fd42782f77c7b141d48164b80dd2be5e6962234d21"
+          ],
+          "roles": [
+            "Host"
+          ],
+          "maximumInstalledVersion": "60.3.49"
+        }
+      },
+      "mandatory": false,
+      "publishedAtUtc": "2026-12-23T21:22:23.5622842\u002B00:00"
+    }
+  ]
+}
