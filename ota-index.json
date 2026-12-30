@@ -3,6 +3,20 @@
   "channel": "stable",
   "releases": [
     {
+      "version": "60.3.57",
+      "buildId": "kale-60357-20261230173008",
+      "tag": "v60.3.57",
+      "releaseId": "c840828236b2811c7c87123e2d02cb99d0a751608c2ff187cfdb6940af7d5d53",
+      "manifestUrl": "https://github.com/kaleotomasyonsistemleri-png/KALE-OTA-Deneme/releases/download/v60.3.57/manifest.json",
+      "target": {
+        "mode": "all",
+        "tokens": null,
+        "scope": null
+      },
+      "mandatory": false,
+      "publishedAtUtc": "2026-12-30T17:43:16.1612710\u002B00:00"
+    },
+    {
       "version": "60.3.56",
       "buildId": "kale-60356-20261227174546",
       "tag": "v60.3.56",
